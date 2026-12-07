@@ -1,0 +1,149 @@
+{
+  "name": "Phirada Thaworn",
+  "nameEn": "PHIRADA THAWORN",
+  "headline": "ออกแบบ วิเคราะห์ เขียน และทดสอบระบบ ครบในคนเดียว ด้วยทีม AI ที่สร้างขึ้นเอง",
+  "intro": "ฉันดูแลระบบอนุมัติเอกสาร WolfApprove R3 ตั้งแต่รับเคสจากลูกค้า ไล่ข้อมูลใน DB อ่านโค้ด แก้ ไปจนถึงทดสอบ และสร้าง Agent Office ขึ้นมาเพื่อให้ทีม AI ช่วยทำงานทั้งหมดนี้ภายใต้การควบคุมของฉัน",
+  "roles": [
+    "System Analyst",
+    "Business Analyst",
+    "Developer",
+    "Tester"
+  ],
+  "contact": [
+    {
+      "label": "อีเมล",
+      "value": "Phiradatha11@gmail.com",
+      "href": "mailto:Phiradatha11@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "value": "github.com/PhiradaThaworn",
+      "href": "https://github.com/PhiradaThaworn"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "sa",
+      "code": "01",
+      "role": "System Analyst",
+      "title": "ออกแบบระบบให้คนกับ AI ทำงานร่วมกันได้อย่างปลอดภัย",
+      "text": "Agent Office คือสถาปัตยกรรมที่ฉันออกแบบเอง: server Node.js แบบไม่มี dependency สื่อสารกับหน้าเว็บผ่าน SSE ควบคุม Claude แบบ headless และมี hook ทุกจุดที่ AI จะลงมือทำ",
+      "points": [
+        "แยกบทบาท agent 5 ตัว: บอส, DB, อ่านโค้ด, แก้โค้ด, เทส",
+        "Hook ตรวจทุก tool call: SQL ได้แค่ SELECT, ต้องอนุมัติก่อนแก้โค้ด",
+        "MCP permission bridge: ขอสิทธิ์ผ่านปุ่มบนเว็บแทน cmd",
+        "Snapshot ไฟล์ก่อนแก้ ดู diff และย้อนกลับได้ทุกไฟล์"
+      ]
+    },
+    {
+      "id": "ba",
+      "code": "02",
+      "role": "Business Analyst",
+      "title": "แปลงกระบวนการธุรกิจให้กลายเป็น flow ที่ทุกคนเห็นภาพเดียวกัน",
+      "text": "จาก draw.io ของโปรเจกต์ลูกค้าอุตสาหกรรมเคมี ฉันทำตัวแปลงที่สร้าง flow แบบโต้ตอบได้ ตั้งแต่ลงทะเบียน vendor, RFP/RFQ จนถึงรับของและใบส่งของ พร้อมผูกกับ work item ใน Azure DevOps",
+      "points": [
+        "Flow P1–P3 มีอนุภาควิ่งตามลูกศร และกด ▶ เดินตาม flow ได้",
+        "ER ของฐานข้อมูลและกราฟโปรเจกต์ สร้างจากของจริง",
+        "Release notes ภาษาคนอ่านง่าย สรุปจาก commit",
+        "แฟ้มเคส: อาการ สาเหตุ หลักฐาน และแผนแก้ เป็นมาตรฐานเดียวกัน"
+      ]
+    },
+    {
+      "id": "dev",
+      "code": "03",
+      "role": "Developer",
+      "title": "เขียนตั้งแต่ backend .NET ไปจนถึงหน้าเว็บ 3D แบบ real-time",
+      "text": "งานหลักคือ WolfApprove R3 (.NET + React/TypeScript) ส่วน Agent Office ฉันเขียนเองทั้งหมด: ฉาก Three.js, ระบบตัวละคร, hand tracking ใน Web Worker และผู้ช่วยสั่งงานด้วยเสียง",
+      "points": [
+        "ออฟฟิศ 3D: instancing + baking ให้ฉากหลายพันชิ้นลื่นแม้เปิดทั้งวัน",
+        "MediaPipe ใน Web Worker: p95 ลดจาก 100 ms เหลือ 17 ms",
+        "ปฏิทินงานจาก git log พร้อมสรุปรายวันด้วย AI",
+        "ผู้ช่วยเสียงภาษาไทย ใช้ token ราว 1.5k ต่อรอบ"
+      ]
+    },
+    {
+      "id": "qa",
+      "code": "04",
+      "role": "Tester",
+      "title": "ทุกอย่างที่ปล่อยออกไปต้องพิสูจน์ได้ว่าทำงานจริง",
+      "text": "มี unit test ครอบกฎความปลอดภัยของ hook ใช้ headless Chrome + CDP ถ่ายภาพหน้าจอ และป้อนวิดีโอปลอมแทนกล้อง เพื่อทดสอบฉาก 3D และ hand tracking โดยไม่ต้องมีคนนั่งดู",
+      "points": [
+        "sql-guard.test.js / gate.test.js กันคำสั่งอันตราย",
+        "เทสบน port และสำเนาแยก ไม่แตะระบบที่ใช้งานจริง",
+        "เทสซี่ (agent) build + รันเทส เมื่อผู้ใช้กดอนุญาตเท่านั้น",
+        "วัดผลจริงทุกครั้ง: fps, draw call, token, เวลา"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "icon": "🐺",
+      "title": "Agent Office",
+      "tag": "AI · Real-time · 3D",
+      "text": "ออฟฟิศ 3D ที่ตัวละครขยับตามงานจริงของทีม AI สั่งงาน อนุมัติ ดู diff และย้อนไฟล์ได้จากหน้าเดียว"
+    },
+    {
+      "icon": "🔐",
+      "title": "Permission Bridge",
+      "tag": "MCP · Security",
+      "text": "เวลา AI ติดสิทธิ์ จะขึ้นการ์ดให้กดอนุญาตบนเว็บ จำเป็นกฎได้ และกันคำสั่งที่ต่อกันหลายตัว"
+    },
+    {
+      "icon": "📅",
+      "title": "Work Calendar",
+      "tag": "Git · AI summary",
+      "text": "ปฏิทินงานจาก commit จริง พร้อมสรุปรายวัน release notes และชื่อ work item จาก Azure DevOps"
+    },
+    {
+      "icon": "🔀",
+      "title": "Flow โปรเจกต์",
+      "tag": "BA · Hand tracking",
+      "text": "flow ธุรกิจของลูกค้าอุตสาหกรรมเคมี ที่ควบคุมด้วยมือผ่านกล้อง มีผู้ช่วยเสียง “โมเล” และอวตาร VRM"
+    },
+    {
+      "icon": "🗄️",
+      "title": "SQL Library",
+      "tag": "DB · Read-only",
+      "text": "คลัง query ที่ทีมเคยใช้สืบเคส ให้ agent ค้นก่อนเขียนใหม่ ช่วยประหยัดทั้งเวลาและ token"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Analysis",
+      "items": [
+        "Requirement & Gap analysis",
+        "Process flow / BPMN",
+        "ER & data mapping",
+        "Root-cause จาก DB จริง"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        ".NET / C#",
+        "React + TypeScript",
+        "Node.js",
+        "Three.js / WebGL",
+        "SQL Server"
+      ]
+    },
+    {
+      "group": "Quality",
+      "items": [
+        "Unit test (xUnit / vitest)",
+        "Headless browser test",
+        "Regression ก่อน release",
+        "Security guard rails"
+      ]
+    },
+    {
+      "group": "AI Ops",
+      "items": [
+        "Claude Code agents",
+        "Hooks & MCP",
+        "Token / cost control",
+        "Prompt design"
+      ]
+    }
+  ]
+}

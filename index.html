@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · SA BA Dev Tester</title>
+<meta name="description" content="Portfolio: System Analyst, Business Analyst, Developer และ Tester ที่ทำงานร่วมกับทีม AI ใน Agent Office">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='22' y='22' width='56' height='56' transform='rotate(45 50 50)' fill='none' stroke='%234de2ff' stroke-width='9'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site/site.css">
+<link rel="stylesheet" href="site/nav.css">
+<link rel="stylesheet" href="site/home.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}</script>
+</head>
+<body class="site home">
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+
+<!-- HUD: fixed read-outs + chapter rail -->
+<div class="hud" aria-hidden="true">
+  <div class="hud-tl mono"><span class="blink">●</span> SYS.ONLINE <span id="hudClock">--:--:--</span></div>
+  <div class="hud-bl mono"><span id="hudShape">CORE</span> · <span id="hudPct">000</span>%</div>
+  <div class="hud-br mono">AGENT·OFFICE / v2026</div>
+</div>
+<nav class="rail" id="rail" aria-label="บท" data-i18n-label="rail"></nav>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<main id="top">
+  <section class="hero left" data-anchor="0" data-shape="core">
+    <div class="wrap">
+      <p class="eyebrow mono reveal">// PORTFOLIO <span class="dim">—</span> <span id="nameEn"></span></p>
+      <h1 class="reveal" id="heroName"></h1>
+      <p class="rolebar reveal mono"><span class="dim">&gt;</span> role: <span class="scramble" id="roleText">System Analyst</span><span class="caret">_</span></p>
+      <p class="lead reveal" id="headline"></p>
+      <div class="cta reveal">
+        <a class="btn primary" href="#works"><span data-i18n="ctaOffice">เข้า Agent Office</span><b aria-hidden="true">→</b></a>
+        <a class="btn ghost" href="https://github.com/PhiradaThaworn" target="_blank" rel="noopener" data-i18n="ctaDash">ดู Dashboard</a>
+      </div>
+      <ul class="role-chips reveal" id="roleChips"></ul>
+    </div>
+    <a class="scroll-cue mono" href="#ch-sa"><span>SCROLL</span><i></i></a>
+  </section>
+
+  <div id="chapters"></div>
+
+  <section class="stats" data-anchor="5" data-shape="team" id="stats">
+    <div class="wrap">
+      <p class="eyebrow mono reveal">// LIVE FROM AGENT OFFICE</p>
+      <h2 class="reveal" data-i18n="statsH">ตัวเลขจริงจากงานจริง</h2>
+      <p class="sub reveal" data-i18n="statsSub">ดึงจาก git และประวัติงานของทีม AI ในเครื่องนี้ แสดงเฉพาะยอดรวม ไม่มีข้อมูลลูกค้า</p>
+      <div class="stat-grid" id="statGrid"></div>
+    </div>
+  </section>
+
+  <section class="works" data-anchor="6" data-shape="team" id="works">
+    <div class="wrap">
+      <p class="eyebrow mono reveal">// SELECTED WORKS</p>
+      <h2 class="reveal" data-i18n="worksH">เครื่องมือและผลงาน</h2>
+      <div class="work-grid" id="workGrid"></div>
+    </div>
+  </section>
+
+  <section class="skills" id="skills" data-anchor="7" data-shape="core" aria-label="ทักษะ" data-i18n-label="skills">
+    <div class="marquee" id="marquee"></div>
+  </section>
+
+  <section class="outro" id="outro" data-anchor="8" data-shape="core">
+    <div class="wrap center">
+      <p class="eyebrow mono reveal">// END OF TRANSMISSION</p>
+      <h2 class="big reveal" data-i18n="outroH">วิเคราะห์ ออกแบบ เขียน ทดสอบ<br><span class="grad">จบในคนเดียว</span></h2>
+      <div class="cta reveal">
+        <a class="btn primary" href="https://github.com/PhiradaThaworn" target="_blank" rel="noopener"><span data-i18n="ctaOffice2">เปิด Agent Office</span><b aria-hidden="true">→</b></a>
+        <a class="btn ghost" href="https://github.com/PhiradaThaworn" target="_blank" rel="noopener" data-i18n="ctaDash">ดู Dashboard</a>
+      </div>
+      <ul class="contact reveal" id="contact"></ul>
+    </div>
+  </section>
+</main>
+
+<script src="site/nav.js"></script>
+<script type="module" src="site/home.js"></script>
+</body>
+</html>

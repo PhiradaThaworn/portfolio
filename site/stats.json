@@ -1,0 +1,14 @@
+{
+ "year": 2026,
+ "commitsMine": 774,
+ "team": {
+  "tasks": 180,
+  "hours": 5.5,
+  "tokens": 74398687
+ },
+ "cases": {
+  "total": 27
+ },
+ "sqlLibrary": 0,
+ "asOf": "2026-12-07"
+}

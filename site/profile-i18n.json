@@ -1,0 +1,341 @@
+{
+  "en": {
+    "ui": {
+      "title": "Portfolio · SA BA Dev Tester",
+      "rail": "Chapters",
+      "skills": "Skills",
+      "ctaOffice": "View works",
+      "ctaOffice2": "GitHub",
+      "ctaDash": "GitHub",
+      "statsH": "Real numbers from real work",
+      "statsSub": "A snapshot from git and the AI team's work history. Totals only — no customer data.",
+      "worksH": "Tools & works",
+      "outroH": "Analyse, design, build, test<br><span class=\"grad\">all by one person</span>",
+      "commits": "my commits in R3 this year",
+      "tasks": "tasks given to the AI team · {h} h",
+      "tokens": "tokens used by the whole team",
+      "cases": "case files investigated and fixed with the AI team",
+      "fb": [
+        "Boss · DB · Code reader · Dev · Tester",
+        "SQL guard, gate, permit, snapshot",
+        "Office, Village, Flow",
+        "SA · BA · Dev · Tester"
+      ]
+    },
+    "headline": "Design, analyse, build and test systems end to end — as one person, with an AI team I built myself.",
+    "intro": "I look after the WolfApprove R3 document-approval system — from taking customer cases, tracing data in the DB and reading code, to fixing and testing — and I built Agent Office so an AI team can help with all of it under my control.",
+    "contact": [
+      {
+        "label": "Email"
+      },
+      {
+        "label": "GitHub"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Designing a system where people and AI work together safely",
+        "text": "Agent Office is an architecture I designed myself: a dependency-free Node.js server that talks to the web page over SSE, drives Claude headlessly, and puts a hook at every point where the AI takes action.",
+        "points": [
+          "5 agent roles: Boss, DB, Code reader, Developer, Tester",
+          "Hooks check every tool call: SQL is SELECT-only, code edits need approval",
+          "MCP permission bridge: grant permissions with buttons on the web instead of cmd",
+          "Files are snapshotted before edits — view the diff and revert any file"
+        ]
+      },
+      {
+        "title": "Turning business processes into flows everyone sees the same way",
+        "text": "From a chemical-industry client project's draw.io diagrams I built a converter that produces interactive flows — from vendor registration and RFP/RFQ through goods receipt and delivery notes — linked to Azure DevOps work items.",
+        "points": [
+          "Flows P1–P3 with particles running along the arrows, plus ▶ to walk through the flow",
+          "Database ER and project graph generated from the real system",
+          "Plain-language release notes summarised from commits",
+          "Case files: symptom, cause, evidence and fix plan in one standard format"
+        ]
+      },
+      {
+        "title": "From .NET backends to real-time 3D web pages",
+        "text": "My main work is WolfApprove R3 (.NET + React/TypeScript). Agent Office I wrote entirely myself: the Three.js scene, the character system, hand tracking in a Web Worker and a voice assistant for giving commands.",
+        "points": [
+          "3D office: instancing + baking keep thousands of objects smooth all day",
+          "MediaPipe in a Web Worker: p95 down from 100 ms to 17 ms",
+          "Work calendar from git log with daily AI summaries",
+          "Thai voice assistant at roughly 1.5k tokens per turn"
+        ]
+      },
+      {
+        "title": "Everything that ships must be proven to work",
+        "text": "Unit tests cover the hooks' safety rules. Headless Chrome + CDP takes screenshots and feeds fake video instead of a camera, so the 3D scene and hand tracking are tested without anyone watching.",
+        "points": [
+          "sql-guard.test.js / gate.test.js block dangerous commands",
+          "Tests run on a separate port and copy — never touching the live system",
+          "Tessy (agent) builds and runs tests only when the user allows it",
+          "Real measurements every time: fps, draw calls, tokens, time"
+        ]
+      }
+    ],
+    "works": [
+      {
+        "text": "A 3D office where characters move with the AI team's real work. Give tasks, approve, view diffs and revert files from one page."
+      },
+      {
+        "text": "When the AI needs a permission, a card appears on the web to allow it — rules can be remembered, and chained commands are blocked."
+      },
+      {
+        "text": "A work calendar from real commits, with daily summaries, release notes and Azure DevOps work-item titles."
+      },
+      {
+        "title": "Project Flow",
+        "text": "Business flows of a chemical-industry client, controlled by hand through the camera, with the voice assistant “Mole” and a VRM avatar."
+      },
+      {
+        "text": "A library of queries the team used to investigate cases; agents search it before writing new ones, saving time and tokens."
+      }
+    ],
+    "skills": [
+      {
+        "items": [
+          "Requirement & Gap analysis",
+          "Process flow / BPMN",
+          "ER & data mapping",
+          "Root cause from real DB data"
+        ]
+      },
+      {},
+      {
+        "items": [
+          "Unit test (xUnit / vitest)",
+          "Headless browser test",
+          "Regression before release",
+          "Security guard rails"
+        ]
+      }
+    ]
+  },
+  "ja": {
+    "ui": {
+      "title": "ポートフォリオ · SA BA Dev Tester",
+      "rail": "章",
+      "skills": "スキル",
+      "ctaOffice": "成果物を見る",
+      "ctaOffice2": "GitHub",
+      "ctaDash": "GitHub",
+      "statsH": "実際の仕事から生まれた実際の数字",
+      "statsSub": "git と AI チームの作業履歴からのスナップショット。合計値のみで、顧客データは含みません。",
+      "worksH": "ツールと成果物",
+      "outroH": "分析・設計・開発・テスト<br><span class=\"grad\">すべてを一人で</span>",
+      "commits": "今年の R3 での私のコミット",
+      "tasks": "AI チームへの依頼 · {h} 時間",
+      "tokens": "チーム全体の使用トークン",
+      "cases": "AI チームと調査・修正したケースファイル",
+      "fb": [
+        "ボス · DB · コード読解 · 開発 · テスト",
+        "SQL guard, gate, permit, snapshot",
+        "オフィス、村、フロー",
+        "SA · BA · Dev · Tester"
+      ]
+    },
+    "headline": "システムの設計・分析・開発・テストを一人で完結。自作の AI チームと共に。",
+    "intro": "私は文書承認システム WolfApprove R3 を担当し、顧客からのケース受付、DB のデータ調査、コードの読解、修正からテストまで行っています。そのすべてを AI チームが私の管理下で手伝えるよう、Agent Office を開発しました。",
+    "contact": [
+      {
+        "label": "メール"
+      },
+      {
+        "label": "GitHub"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "人と AI が安全に協働できるシステムを設計する",
+        "text": "Agent Office は私が自ら設計したアーキテクチャです。依存パッケージなしの Node.js サーバーが SSE で Web ページと通信し、Claude をヘッドレスで制御、AI が操作するすべての地点にフックを設けています。",
+        "points": [
+          "5 つのエージェント役割:ボス、DB、コード読解、開発、テスト",
+          "フックが全ツール呼び出しを検査:SQL は SELECT のみ、コード修正は承認が必要",
+          "MCP 権限ブリッジ:cmd ではなく Web 上のボタンで権限を許可",
+          "修正前にファイルをスナップショット、差分を確認してどのファイルも元に戻せる"
+        ]
+      },
+      {
+        "title": "業務プロセスを、誰もが同じ絵で理解できるフローに",
+        "text": "化学業界の顧客のプロジェクトの draw.io から、ベンダー登録、RFP/RFQ から入荷・納品書までのインタラクティブなフローを生成する変換ツールを作り、Azure DevOps のワークアイテムと連携させました。",
+        "points": [
+          "フロー P1–P3:矢印に沿って粒子が流れ、▶ でフローを順に辿れる",
+          "DB の ER 図とプロジェクトグラフを実データから生成",
+          "コミットから読みやすいリリースノートを要約",
+          "ケースファイル:症状・原因・証拠・修正計画を統一フォーマットで"
+        ]
+      },
+      {
+        "title": ".NET バックエンドからリアルタイム 3D Web ページまで",
+        "text": "主な業務は WolfApprove R3(.NET + React/TypeScript)。Agent Office はすべて自作です:Three.js のシーン、キャラクターシステム、Web Worker でのハンドトラッキング、音声で指示できるアシスタント。",
+        "points": [
+          "3D オフィス:インスタンシングとベイクで数千のオブジェクトでも一日中なめらか",
+          "Web Worker で MediaPipe:p95 を 100 ms から 17 ms に短縮",
+          "git log から作る作業カレンダーと AI による日次サマリー",
+          "タイ語音声アシスタント:1 回あたり約 1.5k トークン"
+        ]
+      },
+      {
+        "title": "リリースするものは、すべて動くことを証明する",
+        "text": "フックの安全ルールはユニットテストで網羅。ヘッドレス Chrome + CDP でスクリーンショットを撮り、カメラの代わりに偽の映像を入力して、3D シーンとハンドトラッキングを人の目なしでテストします。",
+        "points": [
+          "sql-guard.test.js / gate.test.js で危険なコマンドを防止",
+          "別ポート・別コピーでテストし、本番環境には触れない",
+          "テッシー(エージェント)はユーザーが許可した時だけビルドとテストを実行",
+          "毎回実測:fps、ドローコール、トークン、時間"
+        ]
+      }
+    ],
+    "works": [
+      {
+        "text": "AI チームの実際の作業に合わせてキャラクターが動く 3D オフィス。指示・承認・差分確認・ファイルの復元を 1 ページで。"
+      },
+      {
+        "text": "AI が権限を必要とすると、Web 上に許可カードを表示。ルールを記憶でき、連結コマンドもブロック。"
+      },
+      {
+        "text": "実際のコミットから作る作業カレンダー。日次サマリー、リリースノート、Azure DevOps のワークアイテム名付き。"
+      },
+      {
+        "title": "プロジェクトフロー",
+        "text": "カメラによるハンドジェスチャーで操作する 化学業界の顧客の業務フロー。音声アシスタント「モーレ」と VRM アバター付き。"
+      },
+      {
+        "text": "ケース調査で使ったクエリのライブラリ。エージェントが新規作成前に検索し、時間とトークンを節約。"
+      }
+    ],
+    "skills": [
+      {
+        "items": [
+          "要件・ギャップ分析",
+          "業務フロー / BPMN",
+          "ER・データマッピング",
+          "実 DB からの根本原因分析"
+        ]
+      },
+      {},
+      {
+        "items": [
+          "ユニットテスト (xUnit / vitest)",
+          "ヘッドレスブラウザテスト",
+          "リリース前の回帰テスト",
+          "セキュリティガードレール"
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "ui": {
+      "title": "作品集 · SA BA Dev Tester",
+      "rail": "章节",
+      "skills": "技能",
+      "ctaOffice": "查看作品",
+      "ctaOffice2": "GitHub",
+      "ctaDash": "GitHub",
+      "statsH": "来自真实工作的真实数据",
+      "statsSub": "取自 git 与 AI 团队工作记录的快照,仅显示汇总,不含客户数据。",
+      "worksH": "工具与作品",
+      "outroH": "分析、设计、开发、测试<br><span class=\"grad\">一人全包</span>",
+      "commits": "今年我在 R3 的提交",
+      "tasks": "交给 AI 团队的任务 · {h} 小时",
+      "tokens": "团队累计使用的 token",
+      "cases": "与 AI 团队一起调查并修复的案例档案",
+      "fb": [
+        "老板 · 数据库 · 代码阅读 · 开发 · 测试",
+        "SQL guard, gate, permit, snapshot",
+        "办公室、村庄、流程",
+        "SA · BA · Dev · Tester"
+      ]
+    },
+    "headline": "系统设计、分析、开发与测试一人全包——借助我亲手打造的 AI 团队。",
+    "intro": "我负责文档审批系统 WolfApprove R3,从接收客户案例、在数据库中追查数据、阅读代码、修复到测试,并开发了 Agent Office,让 AI 团队在我的掌控下协助完成这一切。",
+    "contact": [
+      {
+        "label": "邮箱"
+      },
+      {
+        "label": "GitHub"
+      }
+    ],
+    "chapters": [
+      {
+        "title": "设计让人与 AI 安全协作的系统",
+        "text": "Agent Office 是我亲自设计的架构:零依赖的 Node.js 服务器通过 SSE 与网页通信,以无头方式驱动 Claude,并在 AI 执行操作的每个环节设置钩子。",
+        "points": [
+          "5 个智能体角色:老板、数据库、代码阅读、开发、测试",
+          "钩子检查每次工具调用:SQL 仅限 SELECT,改代码须先批准",
+          "MCP 权限桥:在网页上点按钮授权,而不是在 cmd 里",
+          "修改前为文件做快照,可查看差异并还原任何文件"
+        ]
+      },
+      {
+        "title": "把业务流程变成人人看得懂的同一张流程图",
+        "text": "我基于 化工客户项目的 draw.io 开发了转换工具,生成可交互的流程——从供应商注册、RFP/RFQ 到收货与送货单——并关联 Azure DevOps 工作项。",
+        "points": [
+          "P1–P3 流程:粒子沿箭头流动,按 ▶ 可逐步走完流程",
+          "数据库 ER 图与项目图谱均由真实系统生成",
+          "从提交记录总结出通俗易懂的发布说明",
+          "案例档案:症状、原因、证据与修复计划统一格式"
+        ]
+      },
+      {
+        "title": "从 .NET 后端到实时 3D 网页",
+        "text": "主要工作是 WolfApprove R3(.NET + React/TypeScript)。Agent Office 则完全由我独立编写:Three.js 场景、角色系统、Web Worker 中的手势追踪,以及语音指令助手。",
+        "points": [
+          "3D 办公室:实例化 + 烘焙,数千个物体全天流畅运行",
+          "在 Web Worker 中运行 MediaPipe:p95 从 100 ms 降至 17 ms",
+          "基于 git log 的工作日历,附 AI 每日总结",
+          "泰语语音助手,每轮约 1.5k token"
+        ]
+      },
+      {
+        "title": "上线的每一项都必须证明真的能用",
+        "text": "单元测试覆盖钩子的安全规则;使用无头 Chrome + CDP 截图,并以伪造视频代替摄像头,无需人工值守即可测试 3D 场景与手势追踪。",
+        "points": [
+          "sql-guard.test.js / gate.test.js 拦截危险命令",
+          "在独立端口与副本上测试,绝不触碰生产系统",
+          "测试员(智能体)仅在用户允许时构建并运行测试",
+          "每次实测:fps、绘制调用、token、耗时"
+        ]
+      }
+    ],
+    "works": [
+      {
+        "text": "角色随 AI 团队真实工作而行动的 3D 办公室。下达任务、审批、查看差异、还原文件,一页搞定。"
+      },
+      {
+        "text": "AI 需要权限时,网页上会弹出授权卡片;可记住规则,并拦截串联命令。"
+      },
+      {
+        "text": "基于真实提交的工作日历,附每日总结、发布说明及 Azure DevOps 工作项标题。"
+      },
+      {
+        "title": "项目流程",
+        "text": "通过摄像头用手势操控的 化工客户业务流程,配有语音助手“Mole”和 VRM 虚拟形象。"
+      },
+      {
+        "text": "团队排查案例时用过的查询库;智能体先检索再编写,节省时间与 token。"
+      }
+    ],
+    "skills": [
+      {
+        "items": [
+          "需求与差距分析",
+          "业务流程 / BPMN",
+          "ER 与数据映射",
+          "基于真实数据库的根因分析"
+        ]
+      },
+      {},
+      {
+        "items": [
+          "单元测试 (xUnit / vitest)",
+          "无头浏览器测试",
+          "发布前回归测试",
+          "安全护栏"
+        ]
+      }
+    ]
+  }
+}
